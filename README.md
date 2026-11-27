@@ -18,7 +18,7 @@
     <tr>
       <td colspan="2" align="center">
         <br>
-        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=rigid2dvoid&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" width="56%" />
+        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=rigid2dvoid&layout=compact&theme=tokyonight&hide_border=true&langs_count=7" width="56%" />
         <br>
       </td>
     </tr>
